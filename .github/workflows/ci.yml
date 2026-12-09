@@ -1,11 +1,7 @@
 
-<<<<<<< HEAD
-name: CI
-=======
-
 name: CI and CD
 
-'on':
+on:
   push:
     branches: [main]
   pull_request:
